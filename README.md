@@ -9,7 +9,7 @@ I'm using GitHub to showcase projects where I apply Python, SQL, data analysis a
 ## What I work with
 
 - **Languages:** Python, SQL, PySpark
-- **Data engineering:** Spark, Databricks, Delta Lake, incremental pipelines, REST APIs, Parquet, GitHub Actions
+- **Data engineering:** Spark, Databricks, Delta Lake, incremental pipelines, REST APIs, Parquet, dbt, GitHub Actions
 - **Cloud:** Azure
 - **Analysis:** Excel, pandas, EDA, a lot of data cleaning
 - **Geospatial:** QGIS, ArcGIS, GeoPandas
